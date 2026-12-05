@@ -117,20 +117,18 @@ csemapp::csem_gui_app()
 | Align constructs | Align vertically / horizontally / left / right / top / bottom; equal spacing for three or more constructs |
 | View | Auto-arrange, Fit, zoom, Save SVG, Indicators follow construct, Snap to grid |
 
-The arrangement made here is re-used in the results diagram.
-<p align="center">
-  <img width="1920" height="883" alt="Calculte Menu" src="https://github.com/user-attachments/assets/6d70d120-1bfd-4b1e-bd85-0fd86f1d7e84" />
-  <br>
-  <em>Example: Calculte Menu</em>
-</p>
 
 ## Analyses
 
-### PLS-SEM and Consistent PLS (PLSc)
+### PLS-SEM and Consistent PLS Setting
 
 Plain PLS treats common factors like composites (loadings slightly too high, paths slightly too low). PLSc corrects the correlations of the *reflective* constructs for measurement error; composite constructs (Mode A / B) are not corrected.
 
-<img width="893" height="644" alt="Algorithm settings" src="https://github.com/user-attachments/assets/aa2ed508-ae6e-4e0f-b696-d80506dc26c7" />
+<p align="center">
+  <img width="1920" height="883" alt="Calculte Menu" src="https://github.com/user-attachments/assets/6d70d120-1bfd-4b1e-bd85-0fd86f1d7e84" />
+  <br>
+  <em>Example: PLS Algorithm Setting</em>
+</p>
 
 ### Bootstrapping
 
