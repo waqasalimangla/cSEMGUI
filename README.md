@@ -123,7 +123,8 @@ The arrangement made here is re-used in the results diagram.
 
 Plain PLS treats common factors like composites (loadings slightly too high, paths slightly too low). PLSc corrects the correlations of the *reflective* constructs for measurement error; composite constructs (Mode A / B) are not corrected.
 
-<img width="684" height="347" alt="Picture2" src="https://github.com/user-attachments/assets/8e02c03c-1046-4da9-abe3-998a42846794" />
+<img width="684" height="347" alt="Picture2" src="https://github.com/user-attachments/assets/de6be421-5ddf-4f25-b70a-618e24caafd4" />
+
 
 ### Importance-performance map analysis (IPMA)
 
