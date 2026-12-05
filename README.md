@@ -76,7 +76,7 @@ csemapp::csem_gui_app()
 5. **Read the results** in the tabs that appear; copy tables to Word/Excel or download Excel files.
 
 <p align="center">
-  <img width="900" alt="model-builder" src="https://github.com/user-attachments/assets/54d47ce4-fdd0-4525-84b8-5bff09a9a1c2" />
+  <img width="708" height="349" alt="Picture1" src="https://github.com/user-attachments/assets/a100bb61-5c2a-4f60-8cc8-9c3824957ccc" />
   <br>
   <em>Example: a PLS-SEM model with seven constructs built entirely in the csemapp Model builder (illustrative screenshot; the data set used for it is not included in the package).</em>
 </p>
@@ -119,11 +119,11 @@ The arrangement made here is re-used in the results diagram.
 
 ## Analyses
 
-### PLS-SEM and Consistent PLS (PLSc)
+### PLS-SEM and PLS Algorithm
 
 Plain PLS treats common factors like composites (loadings slightly too high, paths slightly too low). PLSc corrects the correlations of the *reflective* constructs for measurement error; composite constructs (Mode A / B) are not corrected.
 
-<img width="893" height="644" alt="Algorithm settings" src="https://github.com/user-attachments/assets/aa2ed508-ae6e-4e0f-b696-d80506dc26c7" />
+<img width="684" height="347" alt="Picture2" src="https://github.com/user-attachments/assets/8e02c03c-1046-4da9-abe3-998a42846794" />
 
 ### Importance-performance map analysis (IPMA)
 
@@ -171,3 +171,4 @@ MIT, see [LICENSE.md](LICENSE.md). Copyright (c) 2026 Waqas Ali.
 ## Author and support
 
 Waqas Ali, Department of Business Administration, Mirpur University of Science and Technology (MUST), Pakistan. Questions: Waqas.mbs@must.edu.pk. Bugs and feature requests: <https://github.com/waqasalimangla/cSEMGUI/issues>.
+
