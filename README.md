@@ -1,4 +1,4 @@
-# csemapp
+# csemapp v0.3.1
 
 **A point-and-click interface for PLS-SEM, built on the [cSEM](https://CRAN.R-project.org/package=cSEM) R package.**
 
