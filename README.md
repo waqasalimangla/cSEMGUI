@@ -82,7 +82,7 @@ csemapp::csem_gui_app()
 </p>
 
 <p align="center">
-  <img width="756" alt="Results diagram" src="https://github.com/user-attachments/assets/62ce8f42-861f-486c-8cca-6254e8817210" />
+  <img width="756" alt="Results diagram" src="<img width="708" height="349" alt="Picture1" src="https://github.com/user-attachments/assets/f43cd29a-c6ba-4a3a-8b96-d4f29dd50204" />" />
   <br>
   <em>Example: the results diagram after estimation, showing loadings, path coefficients and R².</em>
 </p>
