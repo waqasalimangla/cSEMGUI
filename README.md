@@ -118,8 +118,11 @@ csemapp::csem_gui_app()
 | View | Auto-arrange, Fit, zoom, Save SVG, Indicators follow construct, Snap to grid |
 
 The arrangement made here is re-used in the results diagram.
-
-<img width="893" height="642" alt="Calculate menu" src="https://github.com/user-attachments/assets/c6a0035f-7fec-4895-9b9d-ec0bd55c41e5" />
+<p align="center">
+  <img width="1920" height="883" alt="Calculte Menu" src="https://github.com/user-attachments/assets/6d70d120-1bfd-4b1e-bd85-0fd86f1d7e84" />
+  <br>
+  <em>Example: Calculte Menu</em>
+</p>
 
 ## Analyses
 
