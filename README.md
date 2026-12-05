@@ -95,7 +95,11 @@ csemapp::csem_gui_app()
 - No data are distributed with the package. The data set used in the accompanying article (Memon et al.) is available from the author on request (Waqas.mbs@must.edu.pk).
 - The left panel lists all variables (MET = numeric, CAT = text); use *Filter variables...* to search. Variables already used in the model are marked.
 
-<img width="898" height="544" alt="Model builder" src="https://github.com/user-attachments/assets/5167269f-ac4b-4d9a-9fda-16caf39080a9" />
+<p align="center">
+  <img width="1920" height="883" alt="3" src="https://github.com/user-attachments/assets/6da1be7f-8434-4366-a370-44b3ef536ef3" />
+  <br>
+  <em>Example: Model Builder</em>
+</p>
 
 ## Model builder
 
