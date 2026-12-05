@@ -76,13 +76,13 @@ csemapp::csem_gui_app()
 5. **Read the results** in the tabs that appear; copy tables to Word/Excel or download Excel files.
 
 <p align="center">
-  <img width="708" height="349" alt="Picture1" src="https://github.com/user-attachments/assets/a100bb61-5c2a-4f60-8cc8-9c3824957ccc" />
+  <img width="708" height="349" alt="Model builder example" src="https://github.com/user-attachments/assets/a100bb61-5c2a-4f60-8cc8-9c3824957ccc" />
   <br>
   <em>Example: a PLS-SEM model with seven constructs built entirely in the csemapp Model builder (illustrative screenshot; the data set used for it is not included in the package).</em>
 </p>
 
 <p align="center">
-  <img width="756" alt="Results diagram" src="<img width="708" height="349" alt="Picture1" src="https://github.com/user-attachments/assets/f43cd29a-c6ba-4a3a-8b96-d4f29dd50204" />" />
+  <img width="708" alt="Results diagram" src="https://github.com/user-attachments/assets/f43cd29a-c6ba-4a3a-8b96-d4f29dd50204" />
   <br>
   <em>Example: the results diagram after estimation, showing loadings, path coefficients and R².</em>
 </p>
@@ -119,16 +119,19 @@ The arrangement made here is re-used in the results diagram.
 
 ## Analyses
 
-### PLS-SEM and PLS Algorithm
+### PLS-SEM and Consistent PLS (PLSc)
 
 Plain PLS treats common factors like composites (loadings slightly too high, paths slightly too low). PLSc corrects the correlations of the *reflective* constructs for measurement error; composite constructs (Mode A / B) are not corrected.
 
-<p align="center">
-  <img width="708" alt="Results diagram" src="https://github.com/user-attachments/assets/f43cd29a-c6ba-4a3a-8b96-d4f29dd50204" />
-  <br>
-  <em>Example: the results diagram after estimation, showing loadings, path coefficients and R².</em>
-</p>
+<img width="893" height="644" alt="Algorithm settings" src="https://github.com/user-attachments/assets/aa2ed508-ae6e-4e0f-b696-d80506dc26c7" />
 
+### Bootstrapping
+
+Re-estimates the model on random resamples of the data to obtain standard errors, t and p values and confidence intervals (parallel, seed-reproducible, for PLS and PLSc).
+
+- **Test type.** Two-tailed tests whether the effect differs from zero in either direction. A one-tailed test is directional: choose the *Hypothesised direction* (positive or negative) in advance. The p value uses the signed t ratio, so an estimate in the opposite direction gets p > 0.5 and is never flagged as significant. The T column keeps its sign, and only the confidence bound in the hypothesised direction is shown (a one-sided interval).
+- **Reference distribution.** By default t = O / STDEV is referred to a Student t distribution with n - 1 degrees of freedom (n = size of the original sample), as in SmartPLS. The bootstrap STDEV is an estimate of the standard error, so t is a studentised statistic and the t distribution allows for the uncertainty in that estimate; it is slightly more conservative than the normal for small n and converges to it as n grows. This is an approximation (the bootstrap t ratio is not exactly t distributed). Select *Standard normal* to check that conclusions do not depend on this choice.
+- **Confidence intervals:** percentile or bias-corrected.
 
 ### Importance-performance map analysis (IPMA)
 
@@ -176,4 +179,3 @@ MIT, see [LICENSE.md](LICENSE.md). Copyright (c) 2026 Waqas Ali.
 ## Author and support
 
 Waqas Ali, Department of Business Administration, Mirpur University of Science and Technology (MUST), Pakistan. Questions: Waqas.mbs@must.edu.pk. Bugs and feature requests: <https://github.com/waqasalimangla/cSEMGUI/issues>.
-
