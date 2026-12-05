@@ -167,8 +167,6 @@ Tests whether the indicators of each reflective construct with at least four ind
 
 Every table has a **Copy to Excel/Word** button; formatting is preserved when pasting.
 
-<img width="896" height="592" alt="Results" src="https://github.com/user-attachments/assets/d33351ab-64ee-4e0c-8e02-2de53d04fe40" />
-
 ## R functions
 
 | Function | Purpose |
