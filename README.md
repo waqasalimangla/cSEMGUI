@@ -96,7 +96,7 @@ csemapp::csem_gui_app()
 - The left panel lists all variables (MET = numeric, CAT = text); use *Filter variables...* to search. Variables already used in the model are marked.
 
 <p align="center">
-  <img width="1920" height="883" alt="3" src="https://github.com/user-attachments/assets/6da1be7f-8434-4366-a370-44b3ef536ef3" />
+  <img width="1920" height="883" alt="3" src="https://github.com/user-attachments/assets/43c10d54-abb1-429f-a332-e7b4f0afc984" />
   <br>
   <em>Example: Model Builder</em>
 </p>
