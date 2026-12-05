@@ -134,6 +134,12 @@ Plain PLS treats common factors like composites (loadings slightly too high, pat
 
 Re-estimates the model on random resamples of the data to obtain standard errors, t and p values and confidence intervals (parallel, seed-reproducible, for PLS and PLSc).
 
+<p align="center">
+  <img width="1920" height="881" alt="5" src="https://github.com/user-attachments/assets/1ac930fa-2c1d-4eee-9265-80021ec5abd3" />
+  <br>
+  <em>Example: Bootstrapping Setting</em>
+</p>
+
 - **Test type.** Two-tailed tests whether the effect differs from zero in either direction. A one-tailed test is directional: choose the *Hypothesised direction* (positive or negative) in advance. The p value uses the signed t ratio, so an estimate in the opposite direction gets p > 0.5 and is never flagged as significant. The T column keeps its sign, and only the confidence bound in the hypothesised direction is shown (a one-sided interval).
 - **Reference distribution.** By default t = O / STDEV is referred to a Student t distribution with n - 1 degrees of freedom (n = size of the original sample), as in SmartPLS. The bootstrap STDEV is an estimate of the standard error, so t is a studentised statistic and the t distribution allows for the uncertainty in that estimate; it is slightly more conservative than the normal for small n and converges to it as n grows. This is an approximation (the bootstrap t ratio is not exactly t distributed). Select *Standard normal* to check that conclusions do not depend on this choice.
 - **Confidence intervals:** percentile or bias-corrected.
@@ -149,8 +155,6 @@ Choose the target construct (an endogenous construct). *Importance* is the unsta
 ### Confirmatory tetrad analysis (CTA)
 
 Tests whether the indicators of each reflective construct with at least four indicators are consistent with a common-factor model (vanishing tetrads). If at least one non-redundant tetrad is significantly different from zero, a reflective specification is rejected and a composite / formative one should be considered.
-
-<img width="899" height="257" alt="CTA settings" src="https://github.com/user-attachments/assets/7279e0c4-2ba1-435b-bcd9-acb78bafe831" />
 
 ## Results
 
